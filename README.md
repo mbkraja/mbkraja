@@ -8,11 +8,11 @@ I'm passionate about Artificial Intelligence, Machine Learning, Robotics, and Em
 
 ## 🚀 About Me
 
-- 🎓 BEng (Hons) Electronic & Electrical Engineering (Artificial Intelligence) 
-- 🤖 AI/ML Intern working on autonomous AI agents and multi-agent systems
-- 🔬 Research experience in Federated Learning & Machine Learning
-- ⚡ Passionate about AI Engineering, Embedded Systems, Robotics, and Automation
-- 💡 Always building projects and learning new technologies
+- 🎓 BEng (Hons) Electronic & Electrical Engineering (Artificial Intelligence).
+- 🤖 AI/ML Intern working on autonomous AI agents and multi-agent systems.
+- 🔬 Research experience in Federated Learning & Machine Learning.
+- ⚡ Passionate about AI Engineering, Embedded Systems, Robotics, and Automation.
+- 💡 Always building projects and learning new technologies.
 
 ---
 
