@@ -89,6 +89,16 @@ I'm passionate about Artificial Intelligence, Machine Learning, Robotics, and Em
 
 ---
 
+ ## Github Stats📈:
+
+ <p align="center">
+   <a href="https://github.com/mbkraja"> 
+     <img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=mbkraja&show_icons=true&locale=en&layout=demo&theme=tokyonight&hide_border=true" /> 
+   </a>  
+ </p> 
+
+<br>
+
 ## 📫 Connect with Me
 
 📧 **Email:** mbkraja@hotmail.com
