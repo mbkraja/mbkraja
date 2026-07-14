@@ -41,25 +41,11 @@ I'm passionate about Artificial Intelligence, Machine Learning, Robotics, and Em
 - Co-authored a research manuscript under peer review.
 
 ---
+## 🚀 Growth & Goals
 
-## 🌱 Currently Learning
-
-- Large Language Models (LLMs)
-- AI Agents
-- RAG Systems
-- Distributed AI
-- Cloud AI Infrastructure
-
----
-
-## 📈 GitHub Goals
-
-- Build impactful AI projects
-- Contribute to Open Source
-- Learn something new every day
-- Share engineering knowledge
-
----
+| 🌱 Currently Learning | 📈 GitHub Goals |
+|------------------------|-----------------|
+| • Large Language Models (LLMs)<br>• AI Agents<br>• RAG Systems<br>• Distributed AI<br>• Cloud AI Infrastructure | • Build impactful AI projects<br>• Contribute to Open Source<br>• Learn something new every day<br>• Share engineering knowledge |
 
  ## Github Stats📈:
 
