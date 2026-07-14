@@ -18,37 +18,9 @@ I'm passionate about Artificial Intelligence, Machine Learning, Robotics, and Em
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
-- Java
-- MATLAB
-- MPLAB Assembly
-
-### AI & Machine Learning
-- Machine Learning
-- Multi-Agent AI Systems
-- Federated Learning
-- Intelligent Automation
-
-### Hardware & Engineering
-- PCB Design
-- Microcontrollers
-- Circuit Design
-- Breadboarding
-- Oscilloscopes
-- Function Generators
-
-### Software & Tools
-- Quartus II
-- NI Multisim
-- OrCAD
-- PSpice
-- CAD
-- Microsoft Excel
-- Git
-- GitHub
-
----
-
+| 💻 Programming Languages | 🤖 AI & Machine Learning | ⚡ Hardware & Engineering | 🛠️ Software & Tools |
+|---------------------------|--------------------------|---------------------------|---------------------|
+| ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)<br>![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge)<br>![Assembly](https://img.shields.io/badge/MPLAB_Assembly-00599C?style=for-the-badge) | ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)<br>![Multi-Agent AI](https://img.shields.io/badge/Multi--Agent_AI-6A1B9A?style=for-the-badge)<br>![Federated Learning](https://img.shields.io/badge/Federated_Learning-1976D2?style=for-the-badge)<br>![Automation](https://img.shields.io/badge/Intelligent_Automation-009688?style=for-the-badge) | ![PCB](https://img.shields.io/badge/PCB_Design-2E7D32?style=for-the-badge)<br>![Microcontrollers](https://img.shields.io/badge/Microcontrollers-455A64?style=for-the-badge)<br>![Circuit Design](https://img.shields.io/badge/Circuit_Design-5D4037?style=for-the-badge)<br>![Oscilloscope](https://img.shields.io/badge/Oscilloscopes-283593?style=for-the-badge) | ![Quartus](https://img.shields.io/badge/Quartus_II-007ACC?style=for-the-badge)<br>![Multisim](https://img.shields.io/badge/NI_Multisim-00599C?style=for-the-badge)<br>![OrCAD](https://img.shields.io/badge/OrCAD-D32F2F?style=for-the-badge)<br>![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)<br>![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) |
 ## 🚀 Featured Projects
 
 ### 🤖 Autonomous Robotics System
